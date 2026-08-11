@@ -1,3 +1,5 @@
+
+
 # flutter_mediasoup_client
 
 Port of mediasoup client for flutter/dart.
@@ -19,3 +21,5 @@ take it upon myself to try this out.
 - Work on Data Producer/Consumer
 
 Pull requests are greatly appreciated!
+
+To use this package, add `flutter_mediasoup_client: ^0.0.1` to your `pubspec.yaml` dependencies and run `flutter pub get`.
